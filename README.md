@@ -12,7 +12,7 @@ Building modern web applications, AI-powered solutions, and immersive 3D experie
 
 # 💫 About Me
 
-🎓 Computer Science Engineering Student
+🎓 Electronics communication Engineering Student
 
 💻 Passionate about Full Stack Web Development
 
