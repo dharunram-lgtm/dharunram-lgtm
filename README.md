@@ -1,172 +1,111 @@
-<h1 align="center">Hi 👋, I'm Dharun Ram</h1>
+# Hi, I'm Dharun Ram 👋
 
-<h3 align="center">
-🚀 Full Stack Web Developer | AI Enthusiast | 3D Web Explorer
-</h3>
+I enjoy building software projects that solve practical problems and exploring different areas of technology.
 
-<p align="center">
-Building modern web applications, AI-powered solutions, and immersive 3D experiences.
-</p>
+My work includes desktop application development, Linux utilities, and AI-assisted applications.
 
 ---
 
-# 💫 About Me
+## 🚀 Projects
 
-🎓 Electronics communication Engineering Student
+### 1. ECHO Knowledge
 
-💻 Passionate about Full Stack Web Development
+**Local-First Knowledge Management Application for Windows**
 
-🤖 Exploring AI Agents & Local LLMs
+[View Repository](https://github.com/dharunram-lgtm/Echo_Knowledge)
 
-🌐 Learning Next.js, React, Three.js and AI Integration
+ECHO Knowledge is a privacy-focused Windows desktop application that helps users organize personal documents and retrieve information through search and AI-assisted workflows.
 
-🚀 Love building projects that solve real-world problems.
-
----
-
-# 🚀 Featured Projects
-
-## 🏛 Civic Care
-Smart Civic Complaint Management System
-
-✔ Complaint Tracking
-
-✔ JWT Authentication
-
-✔ Admin Dashboard
-
-✔ Citizen Portal
-
-✔ Responsive UI
+**Features**
+- Import PDF, Markdown, and plain-text documents.
+- Local document indexing and storage.
+- Semantic search and information retrieval.
+- Knowledge graph exploration.
+- Gemini and Groq integration using personal API keys.
+- Secure API key management through Windows Credential Manager.
 
 **Tech Stack**
 
-HTML • CSS • JavaScript • PHP • MySQL
+`Tauri 2` `Rust` `React 19` `TypeScript` `Vite` `Tailwind CSS` `SQLite`
 
 ---
 
-## 🚆 RailGuard Chain
+### 2. Acer ALG Control Center for Linux
 
-Blockchain-powered Railway Safety & Maintenance Platform
+**Hardware Control and Monitoring Utility for Acer ALG AL15G-53**
 
-✔ Smart Incident Reporting
+[View Repository](https://github.com/dharunram-lgtm/ACEROL-CENTER-FOR-LINUX)
 
-✔ Immutable Maintenance Records
+A GTK3 desktop application designed to bring hardware controls and system monitoring features to the Acer ALG AL15G-53 laptop on Linux.
 
-✔ AI-ready Architecture
+**Features**
+- CPU temperature monitoring.
+- NVIDIA GPU monitoring.
+- Battery status and health information.
+- Keyboard RGB controls through an optional driver.
+- GPU mode switching using system76-power.
+- Application settings persistence.
+- Background monitoring to keep the interface responsive.
 
-✔ Digital Inspection Workflow
+**Tech Stack**
 
----
-
-## 🏠 3D House Viewer
-
-Interactive browser-based 3D visualization platform.
-
-✨ Features
-
-- GLTF/GLB Support
-- Orbit Controls
-- Responsive Design
-- Real-time Rendering
-- Three.js Based
+`Python` `GTK 3` `PyGObject` `Linux` `Bash`
 
 ---
 
-## 🤖 AI Projects
+### 3. Civic Voice
 
-Currently exploring
+**AI-Assisted Civic Complaint Reporting and Management Platform**
 
-- Ollama
-- Qwen Coder
-- Google Stitch
-- AI Agents
-- Local LLM Development
+[View Repository](https://github.com/dharunram-lgtm/civic-voice)
 
----
+Civic Voice is a civic technology project designed to simplify the process of reporting local issues and managing complaints through different administrative roles.
 
-# 💻 Tech Stack
+**Features**
+- Citizen complaint submission.
+- Complaint status tracking.
+- Role-based workflows for citizens, officers, head officers, and administrators.
+- Department-based complaint management.
+- Image analysis using YOLOv8.
+- AI-assisted complaint analysis using Gemini.
+- Text classification and complaint categorization.
 
-### Languages
+**Tech Stack**
 
-![HTML5](https://img.shields.io/badge/HTML-E34F26?style=for-the-badge&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS-1572B6?style=for-the-badge&logo=css3&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-black?style=for-the-badge&logo=javascript)
-![C](https://img.shields.io/badge/C-blue?style=for-the-badge&logo=c)
-
-### Frontend
-
-![Three.js](https://img.shields.io/badge/Three.js-black?style=for-the-badge&logo=three.js)
-
-### Backend
-
-![PHP](https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php)
-
-### Database
-
-![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql)
-
-### Tools
-
-Git • GitHub • VS Code • Postman • Figma
+`JavaScript` `Node.js` `Express.js` `MongoDB` `Python` `FastAPI` `YOLOv8` `Gemini`
 
 ---
 
-# 🌱 Currently Learning
+## 🛠 Technologies Used Across Projects
 
-- React
-- Next.js
-- TypeScript
-- Node.js
-- Express
-- MongoDB
-- Docker
-- AI Agents
-- LangChain
-- Ollama
-
----
-
-# 📈 GitHub Stats
-
-<p align="center">
-
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=dharunram-lgtm&show_icons=true&theme=tokyonight"/>
-
-<img height="170" src="https://github-readme-streak-stats.herokuapp.com/?user=dharunram-lgtm&theme=tokyonight"/>
-
-</p>
-
-<p align="center">
-
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=dharunram-lgtm&layout=compact&theme=tokyonight"/>
-
-</p>
+| Category | Technologies |
+|---|---|
+| Languages | JavaScript, TypeScript, Python, Rust |
+| Frontend | React, Tailwind CSS |
+| Desktop | Tauri, GTK 3 |
+| Backend | Node.js, Express.js, FastAPI |
+| Database | SQLite, MongoDB |
+| AI Integration | Gemini, Groq, YOLOv8 |
+| Tools | Git, GitHub, Vite, Linux |
 
 ---
 
-# 🏆 GitHub Trophies
+## 💡 Areas of Interest
 
-<p align="center">
-
-<img src="https://github-profile-trophy.vercel.app/?username=dharunram-lgtm&theme=algolia&row=1&column=7"/>
-
-</p>
+- Software Development
+- Desktop Application Development
+- Linux Development
+- Artificial Intelligence Integration
+- Building Practical Software Solutions
 
 ---
 
-# 📫 Connect With Me
+## 📫 Connect
 
-GitHub
-
-https://github.com/dharunram-lgtm
+**GitHub:** [dharunram-lgtm](https://github.com/dharunram-lgtm)
 
 ---
 
 <p align="center">
-
-⭐ Thanks for visiting my profile!
-
-Let's build something amazing together 🚀
-
+  <i>Learning through building. Improving through experience.</i>
 </p>
